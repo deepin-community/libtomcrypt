@@ -1,3 +1,12 @@
+libtomcrypt (1.18.2+dfsg-7deepin2) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-146431 (high) - Avoid timing leakage in
+    ltc_ecc_mulmod_timing   Upstream:
+    https://github.com/libtom/libtomcrypt/commit/e019291702c064459ee8cbf
+    f57fab2098f7f518c
+
+ -- deepin-ci-robot <packages@deepin.org>  Tue, 15 Dec 2026 09:21:42 +0800
+
 libtomcrypt (1.18.2+dfsg-7deepin1) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).

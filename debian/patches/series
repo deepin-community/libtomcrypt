@@ -1,2 +1,3 @@
 CVE-2019-17362.diff
 build-reproductible.patch
+CVE-2026-146431.patch
